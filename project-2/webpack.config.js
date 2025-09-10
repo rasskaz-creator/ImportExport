@@ -7,24 +7,22 @@ module.exports = {
   output: {
     filename: 'bundle.js',
     path: path.resolve(__dirname, 'dist'),
-    clean: true,
+    clean: true
   },
   module: {
     rules: [
-      {
-        test: /\.css$/i,
-        use: [MiniCssExtractPlugin.loader, 'css-loader'],
-      },
-    ],
+    //   {
+    //     test: /\.css$/i,
+    //     use: [MiniCssExtractPlugin.loader, 'css-loader']
+    //   }
+    ]
   },
   plugins: [
-    new HtmlWebpackPlugin({
-      template: './src/index.html',
-    }),
-    new MiniCssExtractPlugin(),
+    new HtmlWebpackPlugin({ template: './src/index.html' }),
+    // new MiniCssExtractPlugin()
   ],
   devServer: {
     static: './dist',
-    port: 8080,
-  },
+    port: 8080
+  }
 };
