@@ -11,15 +11,15 @@ module.exports = {
   },
   module: {
     rules: [
-    //   {
-    //     test: /\.css$/i,
-    //     use: [MiniCssExtractPlugin.loader, 'css-loader']
-    //   }
+      {
+        test: /\.css$/i,
+        use: [MiniCssExtractPlugin.loader, 'css-loader']
+      }
     ]
   },
   plugins: [
     new HtmlWebpackPlugin({ template: './src/index.html' }),
-    // new MiniCssExtractPlugin()
+    new MiniCssExtractPlugin()
   ],
   devServer: {
     static: './dist',
